@@ -48,13 +48,7 @@ def create_app(db=None):
 
     return app
 
+app = create_app()
 
 if __name__ == "__main__":
-    try:
-        application = create_app()
-    except ServerSelectionTimeoutError:
-        raise SystemExit(
-            "Could not connect to MongoDB. Start the MongoDB service, "
-            "or check MONGO_URI in backend/.env."
-        )
-    application.run(port=5000)
+    app.run(port=5000)
