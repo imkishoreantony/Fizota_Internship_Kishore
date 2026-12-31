@@ -118,3 +118,5 @@ main { padding: 16px 0 64px; }
   .panel { padding: 20px; margin-top: 12px; }
 }
 @media (prefers-reduced-motion: reduce) { .poster img { transition: none; } }
+.footer { display: grid; gap: 6px; padding: 24px 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; text-align: center; }
+.made-by { color: var(--ink); font-size: 16px; }

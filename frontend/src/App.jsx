@@ -37,6 +37,17 @@ export default function App() {
           />
         </Routes>
       </main>
+      <footer className="footer">
+  <p className="made-by">Designed and built by <b>Kishore S</b></p>
+  <p>
+    <a href="https://github.com/imkishoreantony" target="_blank" rel="noreferrer">GitHub</a>
+    {" · "}
+    <a href="www.linkedin.com/in/kishore-s-795447216" target="_blank" rel="noreferrer">LinkedIn</a>
+    {" · "}
+    <a href="https://kishore-s-240191601030.vercel.app/" target="_blank" rel="noreferrer">Portfolio</a>
+  </p>
+  <p>Internship project for Fizota. This is a demo, not the official website.</p>
+</footer>
     </>
   );
 }
